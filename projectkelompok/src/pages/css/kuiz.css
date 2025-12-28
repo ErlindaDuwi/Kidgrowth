@@ -1,0 +1,113 @@
+.kuis-container {
+  text-align: center;
+  margin-top: 90px;
+  padding: 20px;
+  background-color: #f9fff4;
+  min-height: 100vh;
+}
+
+.title {
+  color: #4d8b2b;
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #444;
+  font-size: 1rem;
+  margin-bottom: 30px;
+}
+
+/* ===== Bagian Pencarian ===== */
+.search-section {
+  max-width: 500px;
+  margin: 0 auto 25px auto;
+}
+
+.search-title {
+  text-align: left;
+  font-size: 1rem;
+  color: #4d8b2b;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.search-form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-form input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #c8e6c9;
+  outline: none;
+  font-size: 0.95rem;
+  background-color: white; /* tetap putih biar kontras */
+}
+
+.search-form input:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 3px #a5d6a7;
+}
+
+.search-form button {
+  background-color: #8bc34a;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.search-form button:hover {
+  background-color: #76b041;
+}
+
+/* ===== Daftar Kuis ===== */
+.kuis-list {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.kuis-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f7f9f7;
+  padding: 14px 18px;
+  margin: 10px 0;
+  border-radius: 12px;
+  transition: background 0.3s;
+}
+
+.kuis-item:hover {
+  background: #eef9e6;
+}
+
+.badge {
+  background-color: #8bc34a;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: none;            /* hilangkan garis tepi */
+  box-shadow: none;        /* hilangkan bayangan hitam */
+  outline: none;           /* hilangkan outline fokus */
+}
+
+.no-result {
+  color: #888;
+  margin-top: 15px;
+  font-style: italic;
+}

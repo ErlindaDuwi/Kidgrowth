@@ -1,0 +1,203 @@
+/* ====== RESET DASAR ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #fffefc;
+  color: #333;
+}
+
+/* ====== CONTAINER UTAMA ====== */
+.aktivitas-container {
+  padding: 0 60px;
+  margin-top: 110px; /* agar turun dari header */
+}
+
+/* ===== HEADER SECTION ===== */
+.header-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 0;
+  border-radius: 20px;
+  gap: 40px;
+}
+
+.text-content {
+  max-width: 500px;
+}
+
+.text-content h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #0F620C;
+}
+
+.text-content h1 span {
+  color: #0F620C; /* warna hijau cerah */
+}
+
+.text-content p {
+  margin: 15px 0 25px;
+  color: #555;
+  font-size: 1.1rem;
+}
+
+.btn-aktivitas {
+  background-color: #f6b400;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-aktivitas:hover {
+  background-color: #d99c00;
+}
+
+.baby-images img {
+  width: 550px;
+  max-width: 100%;
+}
+
+/* ===== REKOMENDASI AKTIVITAS ===== */
+.aktivitas-rekomendasi {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-start;
+  margin-top: 50px;
+  background: #f9fff5;
+  border-radius: 20px;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+.aktivitas-card {
+  flex: 1 1 250px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.aktivitas-card:hover {
+  transform: translateY(-5px);
+}
+
+.aktivitas-card img {
+  height: 150px;
+  margin-bottom: 15px;
+}
+
+.aktivitas-card h3 {
+  font-size: 1rem;
+  color: #333;
+  min-height: 48px;
+}
+
+.btn-detail {
+  margin-top: 15px;
+  background-color: #f6b400;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-detail:hover {
+  background-color: #d99c00;
+}
+
+/* ===== TAHAPAN PERKEMBANGAN ===== */
+.tahapan {
+  margin-top: 60px;
+  background-color: #f9fff5;
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+}
+
+.tahapan h2 {
+  font-size: 1.6rem;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.tahapan-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.tahapan-item {
+  background-color: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  width: 150px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.tahapan-item:hover {
+  transform: translateY(-5px);
+}
+
+.tahapan-item img {
+  height: 90px;
+}
+
+.tahapan-item h4 {
+  margin-top: 10px;
+  color: #333;
+}
+
+.tahapan-item p {
+  color: #777;
+  font-size: 0.9rem;
+}
+
+/* ===== RESPONSIF ===== */
+@media (max-width: 992px) {
+  .header-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .text-content {
+    max-width: 100%;
+  }
+
+  .baby-images img {
+    width: 80%;
+  }
+
+  .aktivitas-rekomendasi {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .aktivitas-card {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .tahapan-list {
+    flex-direction: column;
+    align-items: center;
+  }
+}

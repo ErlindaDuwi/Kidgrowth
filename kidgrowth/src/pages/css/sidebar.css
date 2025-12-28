@@ -1,0 +1,77 @@
+/* === SIDEBAR === */
+.sidebar {
+  background-color: #c7ea8f;
+  width: 230px;
+  height: 100vh;
+  flex-shrink: 0; /* ✅ jangan mengecilkan konten utama */
+  position: fixed;
+  top: 0;
+  left: 0;
+  overflow-y: auto;
+  z-index: 10;
+}
+
+/* === LOGO SECTION === */
+.logo-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+  height: auto;
+}
+
+.logo {
+  width: 190px !important;
+  height: auto !important;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+.logo-text {
+  font-size: 20px; /* sedikit lebih besar agar seimbang */
+  color: #2b3d2f;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* === MENU === */
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.menu li {
+  width: 100%;
+}
+
+.menu li a {
+  display: block;
+  padding: 16px 20px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  background-color: transparent;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+/* === MENU AKTIF === */
+.menu li.active a {
+  background-color: #7ec243;
+  color: white;
+}
+
+/* === MENU HOVER === */
+.menu li a:hover {
+  background-color: #a4db71;
+  color: #1a2d18;
+}

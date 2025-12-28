@@ -1,0 +1,16 @@
+/* Untuk Register button */
+.login-button {
+  background-color: #A3D977;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.login-button:hover {
+  background-color: #8BC34A;
+}

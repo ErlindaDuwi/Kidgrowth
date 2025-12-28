@@ -1,0 +1,152 @@
+/* CONTAINER UTAMA */
+.container-admin {
+    display: flex;
+    background-color: #f4f5f0;
+    min-height: 100vh;
+}
+
+/* KONTEN UTAMA (Di sebelah sidebar) */
+.content {
+    /* Perbaikan: Ganti margin-left dengan flex-grow */
+    flex-grow: 1; /* Konten akan mengisi seluruh sisa ruang yang tersedia */
+    padding: 20px 40px;
+    background: linear-gradient(to bottom right, #ffffff, #f8fce6);
+}
+
+/* BLOK SELAMAT DATANG */
+.welcome {
+    text-align: right; /* Diubah menjadi right sesuai tampilan di gambar */
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    color: #6ca629;
+    /* Tambahan: Menghapus margin-bottom agar lebih dekat ke bagian lain jika diperlukan */
+    margin-bottom: 20px; 
+}
+
+/* JUDUL/BAGIAN PENGGUNA */
+.user-section h3 {
+    margin-top: 20px;
+    color: #6ca629;
+}
+
+/* KOTAK PENCARIAN */
+.search-box {
+  margin-top: 20px;
+  display: flex;
+  align-items: center; /* sejajarkan vertikal */
+  gap: 10px;
+}
+
+/* Input pencarian */
+.search-box input {
+  flex: 1;
+  height: 40px;
+  padding: 0 14px;
+  border: 1px solid #6ca629;
+  border-radius: 6px;
+  font-size: 14px;
+  line-height: 40px; /* penting untuk vertikal align */
+  outline: none;
+  box-sizing: border-box;
+  background-color: #fff;
+}
+
+/* ====== KOTAK PENCARIAN ====== */
+.search-box {
+  display: flex;
+  align-items: center; /* sejajarkan vertikal */
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+/* Input pencarian */
+.search-box input {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #c5e1a5;
+  outline: none;
+  height: 40px; /* pastikan sejajar dengan tombol */
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+.search-box input:focus {
+  border-color: #aed581;
+}
+
+/* Tombol Cari */
+.search-btn {
+  background-color: #8bc34a;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  height: 40px; /* tinggi sama dengan input */
+  display: flex;
+  align-items: center; /* teks di tengah vertikal */
+  justify-content: center;
+  box-sizing: border-box;
+  font-size: 14px;
+  margin-top: 0px;
+}
+
+.search-btn:hover {
+  background-color: #7cb342;
+}
+
+/* TABEL PENGGUNA */
+.user-table {
+    margin-top: 20px;
+    width: 100%; /* Pastikan tabel mengisi lebar penuh area konten */
+    border-collapse: collapse;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Tambahan: Efek bayangan */
+}
+
+.user-table th {
+    background-color: #e0f2c2;
+    padding: 10px;
+    color: #3a5f0b;
+    text-align: left;
+    border: 1px solid #e0f2c2; /* Tambahan: Border agar rapi */
+}
+
+.user-table td {
+    padding: 10px; /* Sedikit lebih besar dari 8px agar tidak terlalu mepet */
+    border-bottom: 1px solid #ddd;
+    /* Tambahan: Border kiri dan kanan jika diinginkan */
+    border-left: 1px solid #f9f9f9; 
+    border-right: 1px solid #f9f9f9;
+}
+
+/* TOMBOL EDIT */
+.edit-btn {
+    background-color: #7bc043;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 5px 12px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.edit-btn:hover {
+    background-color: #6ca629;
+}
+
+/* TOMBOL HAPUS */
+.delete-btn {
+    background-color: #7bc043;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 5px 12px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.delete-btn:hover {
+    background-color: #a7d092;
+}

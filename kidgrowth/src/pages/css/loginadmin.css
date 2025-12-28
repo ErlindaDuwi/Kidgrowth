@@ -1,0 +1,149 @@
+/* ======= Layout Container ======= */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to bottom, #fffaec, #f3fce4);
+  font-family: "Poppins", sans-serif;
+  padding: 20px;
+}
+
+/* ======= Kartu Utama ======= */
+.login-card {
+  display: flex;
+  background-color: #fff;
+  border-radius: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 800px;
+  max-width: 95%;
+}
+
+.login-left {
+  background-color: #BDE07F;
+  width: 50%;
+  position: relative; 
+  display: flex;
+  flex-direction: column;
+  /* PERBAIKAN 1: Menggunakan 'center' untuk menempatkan ilustrasi di tengah vertikal */
+  justify-content: center;
+  align-items: center;
+  /* PERBAIKAN 2: Padding yang lebih merata dan minimal */
+  padding: 120px; 
+}
+
+/* Logo di pojok kiri atas */
+.login-logo {
+  position: absolute;
+  /* PERBAIKAN 3: Mengurangi nilai 'top' agar logo lebih ke atas (pojok) */
+  top: -40px; /* Disesuaikan dari 20px menjadi 30px, tergantung tampilan. Jika masih kurang, kurangi lagi */
+  left: 20px; /* Jarak dari kiri agar sejajar dengan padding konten */
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.login-logo img {
+  width: 160px;
+  height: auto;
+}
+
+/* Ilustrasi Ibu dan Anak */
+.login-image {
+  width: 300px;
+  height: auto;
+  /* Ilustrasi akan secara otomatis berada di tengah vertikal karena justify-content: center */
+  margin-top: 0; 
+  z-index: 1;
+}
+
+/* -------------------------------------- */
+/* ======= BAGIAN KANAN DAN FORM (TIDAK BERUBAH) ======= */
+/* -------------------------------------- */
+.login-right {
+  width: 50%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 24px;
+}
+
+/* ======= Form ======= */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.login-form input {
+  border: none;
+  background-color: #f7f7f7;
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.login-form input:focus {
+  border: 1px solid #a8d39f;
+  box-shadow: 0 0 4px rgba(102, 187, 106, 0.3);
+}
+
+/* ======= Tombol ======= */
+.login-button {
+  background-color: #8BC34A;
+  color: white;
+  font-weight: 500;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.login-button:hover {
+  background-color: #57a45b;
+}
+
+/* ======= Responsif ======= */
+@media (max-width: 600px) {
+  .login-card {
+    flex-direction: column;
+    width: 90%;
+  }
+
+  .login-left,
+  .login-right {
+    width: 100%;
+  }
+
+  .login-left {
+    padding: 30px;
+    justify-content: center;
+    min-height: 200px;
+  }
+
+  .login-image {
+    width: 150px;
+  }
+
+  .login-logo {
+    /* Mengatur ulang posisi logo untuk mode responsif */
+    position: relative; 
+    top: 0;
+    left: 0;
+    margin-bottom: 15px;
+    /* Tambahkan align-self: center; jika Anda ingin logo di tengah saat mode mobile */
+  }
+}

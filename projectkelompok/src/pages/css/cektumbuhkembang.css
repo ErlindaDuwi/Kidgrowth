@@ -1,0 +1,216 @@
+.cek-container {
+  padding: 100px 20px;
+  background: linear-gradient(#ffffff, #e8f9e6);
+  min-height: 100vh;
+  text-align: center;
+}
+
+.title {
+  color: #2d7b2e;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.cek-form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  width: 60%;
+  margin: 0 auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cek-form label {
+  display: block;
+  font-weight: 500;
+  color: #333;
+  margin-top: 15px;
+  text-align: left;
+}
+
+.cek-form input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.gender-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.gender-btn {
+  flex: 1;
+  padding: 10px 0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #eaeaea;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.gender-btn.active {
+  background-color: #8bc34a;
+  color: #fff;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.submit-btn {
+  margin-top: 25px;
+  width: 100%;
+  padding: 12px;
+  background: #8bc34a;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #76ad3d;
+}
+/* Overlay */
+.hasil-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+/* Card utama */
+.hasil-card {
+  background: #f9fbe7;
+  width: 90%;
+  max-width: 520px;
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Judul */
+.hasil-title {
+  color: #6b8e23;
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+/* Isi */
+.hasil-content p {
+  margin: 6px 0;
+  font-size: 16px;
+}
+
+/* Status warna */
+.status {
+  margin-left: 6px;
+  font-weight: bold;
+}
+
+.status.normal {
+  color: green;
+}
+
+.status.warning {
+  color: red;
+}
+
+/* Box kategori */
+.hasil-box {
+  background: #fff;
+  padding: 12px;
+  margin: 15px 0;
+  border-radius: 10px;
+}
+
+/* Saran */
+.hasil-saran {
+  background: #fff3cd;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+/* Tombol */
+.hasil-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.btn-primary {
+  background: #8bc34a;
+  border: none;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-secondary {
+  background: #c8e6c9;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+/* ============================= */
+/* HASIL TERAKHIR (CENTERED)     */
+/* ============================= */
+
+.hasil-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+  width: 100%;
+  background: transparent;   /* ✅ ikut background halaman */
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+
+}
+
+/* supaya card tidak melebar */
+.hasil-wrapper .hasil-card {
+  max-width: 500px;
+  width: 100%;
+}
+
+/* opsional: efek muncul halus */
+.hasil-wrapper {
+  animation: fadeUp 0.4s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+

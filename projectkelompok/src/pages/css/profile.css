@@ -1,0 +1,211 @@
+.child-profile-container {
+  background-color: #f8fdf5;
+  min-height: 100vh;
+  padding-top: 130px; /* agar tidak ketimpa navbar */
+  padding-left: 80px;
+  padding-right: 80px;
+  padding-bottom: 40px;
+  font-family: "Poppins", sans-serif;
+}
+
+.child-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #3b5d24;
+  margin-bottom: 15px;
+}
+
+.child-subtitle {
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* Box profil utama */
+.child-profile-box {
+  display: flex;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+  gap: 40px;
+  align-items: center;
+}
+.edit-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.delete-photo-btn {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-photo-btn:hover {
+  background-color: #c0392b;
+}
+
+.child-photo {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.child-photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Info anak */
+.child-info {
+  flex: 2;
+}
+
+.child-info table {
+  width: 100%;
+  font-size: 15px;
+}
+
+.child-info td {
+  padding: 6px 12px;
+  color: #444;
+}
+
+.child-info td:first-child {
+  font-weight: 500;
+  color: #222;
+}
+
+/* Bagian detail imunisasi */
+.child-section {
+  margin-top: 40px;
+}
+
+.child-section-title {
+  display: inline-block;
+  background-color: #f7c77d;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: 600;
+  color: #3b2b12;
+}
+
+.child-section-box {
+  background-color: #f0f9e9;
+  border-radius: 14px;
+  padding: 18px 25px;
+  margin-top: 12px;
+  color: #333;
+}
+
+/* Riwayat imunisasi */
+.child-imunisasi-list {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.child-imunisasi-item {
+  background-color: #fff;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+.child-imunisasi-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.child-imunisasi-icon {
+  width: 18px;
+  height: 28px;
+  background-color: #a2e19d;
+  border-radius: 8px;
+}
+
+.child-imunisasi-dates p {
+  font-size: 14px;
+  color: #444;
+  margin: 0;
+}
+/* Tombol Edit dan Simpan */
+.edit-buttons {
+  margin-top: 15px;
+}
+
+.edit-btn, .save-btn {
+  background-color: #8bc34a;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.edit-btn:hover, .save-btn:hover {
+  background-color: #6da630;
+}
+
+/* Input dan select dalam mode edit */
+.child-info input,
+.child-info select {
+  width: 100%;
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: "Poppins", sans-serif;
+}
+/* ==== Tambahan untuk fitur edit foto ==== */
+.input-foto {
+  margin-top: 10px;
+  background-color: #f5f9f2;
+  border: 1px solid #a5d27d;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.input-foto:hover {
+  background-color: #e8f5e9;
+}
+
+/* Saat mode edit aktif */
+.child-photo input[type="file"] {
+  display: block;
+}
+.child-photo-circle {
+  width: 130px;
+  height: 130px;
+  background-color: #cfeb9e;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* gambar tetap di dalam bulatan */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.child-photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* biar gambar pas di lingkaran */
+  border-radius: 50%;
+  transition: 0.3s ease;
+}

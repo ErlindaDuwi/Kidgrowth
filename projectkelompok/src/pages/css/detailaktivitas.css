@@ -1,0 +1,87 @@
+.detail-aktivitas-container {
+  background-color: #f9fff4;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.artikel-container {
+  background-color: #ffffff;
+  max-width: 900px;
+  margin-top: 100px;
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0px 2px 10px rgba(77, 139, 43, 0.15);
+  text-align: center;
+}
+
+.judul-artikel {
+  color: #4d8b2b;
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+}
+
+.tanggal {
+  color: #808080;
+  font-size: 0.9rem;
+  margin-bottom: 25px;
+}
+
+.artikel-container p {
+  color: #333333;
+  line-height: 1.8;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.btn-kembali {
+  margin-top: 30px;
+  padding: 10px 25px;
+  background-color: #4d8b2b;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+.btn-kembali:hover {
+  background-color: #3c7323;
+}
+.detail-wrapper {
+  min-height: 100vh;
+  background-color: #f5f7f4;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 110px 20px;
+}
+
+.detail-card {
+  background: #ffffff;
+  max-width: 900px;
+  width: 100%;
+  padding: 50px 60px;
+  border-radius: 24px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+/* JUDUL HIJAU */
+.detail-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #4caf50; /* hijau seperti contoh */
+  margin-bottom: 25px;
+}
+
+/* DESKRIPSI */
+.detail-desc {
+  font-size: 18px;
+  line-height: 1.9;
+  color: #333;
+  text-align: center;
+}
